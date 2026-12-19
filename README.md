@@ -14,7 +14,7 @@ In a traditional IT helpdesk environment, support technicians manually review in
 
 This manual process can increase administrative workload, cause inconsistent ticket classification and delay incident handling.
 
-## The proposed solution explores how AI and workflow automation can assist technicians in performing these repetitive tasks while maintaining human oversight.
+The proposed solution explores how AI and workflow automation can assist technicians in performing these repetitive tasks while maintaining human oversight.
 
 ## 3. Project Objectives
 
@@ -27,7 +27,7 @@ This manual process can increase administrative workload, cause inconsistent tic
 * Implement error handling, logging and testing.
 * Apply professional software development and IT service management practices.
 
-### 4. Planned Features
+## 4. Planned Features
 
 * IT support ticket submission.
 * Automatic ticket ID generation.
@@ -98,7 +98,7 @@ Current phase: Project Initiation and Planning.
 
 | Document                                        | Description                                        |
 | ----------------------------------------------- | -------------------------------------------------- |
-| `[Project Charter](docs/project-charter.md)`  | Business objectives, project scope and constraints |
+| [Project Charter](docs/project-charter.md)  | Business objectives, project scope and constraints |
 
 ## 9. Learning Outcomes
 
