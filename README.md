@@ -43,20 +43,20 @@ This manual process can increase administrative workload, cause inconsistent tic
 
 ## 5. Proposed Technology Stack
 
-| Technology         | Purpose                         |
-| ------------------ | ------------------------------- |
-| Python             | Backend application development |
-| FastAPI            | REST API development            |
-| Ollama             | Local AI model integration      |
-| n8n                | Workflow automation             |
-| SQLite             | Database management             |
-| Pydantic           | Data validation                 |
-| Postman            | API testing                     |
-| Pytest             | Automated software testing      |
-| Git                | Version control                 |
-| GitHub             | Project and task management     |
-| GitHub Project     | Project and task management     |
-| Visual Studio Code | Development environment         |
+| Technology         | Purpose                               |
+| ------------------ | ------------------------------------- |
+| Python             | Backend application development       |
+| FastAPI            | REST API development                  |
+| Ollama             | Local AI model integration            |
+| n8n                | Workflow automation                   |
+| SQLite             | Database management                   |
+| Pydantic           | Data validation                       |
+| Postman            | API testing                           |
+| Pytest             | Automated software testing            |
+| Git                | Version control                       |
+| GitHub             | Source code hosting and collaboration |
+| GitHub Project     | Project and task management           |
+| Visual Studio Code | Development environment               |
 
 ## 6. Development Methodology
 
@@ -96,9 +96,9 @@ Current phase: Project Initiation and Planning.
 
 ## 8. Project Documentation
 
-| Document        | Description                                        |
-| --------------- | -------------------------------------------------- |
-| Project Charter | Business objectives, project scope and constraints |
+| Document                                        | Description                                        |
+| ----------------------------------------------- | -------------------------------------------------- |
+| `[Project Charter](docs/project-charter.md)`  | Business objectives, project scope and constraints |
 
 ## 9. Learning Outcomes
 

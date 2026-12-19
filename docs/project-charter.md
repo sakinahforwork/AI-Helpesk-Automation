@@ -10,7 +10,7 @@
 | Version           | 1.0                               |
 | Status            | Draft                             |
 
-### 2. Project Background (Fake scenario)
+### 2. Project Background (Simulated Scenario)
 
    The IT department receives various technical support requests from employees, including network connectivity issues, hardware problems, software errors and user account issues.
 
@@ -31,7 +31,7 @@
 
 ### 5. Project Scope
 
-####  In Scope
+#### In Scope
 
 * Python application development.
 * REST API development and integration.
@@ -54,7 +54,7 @@
 * FastAPI
 * Ollama
 * n8n
-* SQLIte
+* SQLI]te
 * Postman
 * Pytest
 * Git and GitHub
@@ -89,20 +89,15 @@
 
 ### 10. Project Deliverables
 
-    * Project documentation.
-    * Python application.
-    * REST API.
-    * AI integration module.
-    * n8n Project documentation.
-    * Python application.
-    * REST API.
-    * AI integration module.
-    * n8n automation workflow.
-    * SQLite database.
-    * Test report.
-    * Deployment guide.automation workflow.
-    * SQLite database.
-    * Test report.
-    * Deployment guide.
+- Project documentation.
+- Python application.
+- REST API.
+- AI integration module.
+- n8n automation workflow.
+- SQLite database.
+- Test report.
+- Deployment guide.
 
 ### 11. Approval
+
+Status: Pending simulated stakeholder review.
