@@ -96,9 +96,9 @@ Current phase: Project Initiation and Planning.
 
 ## 8. Project Documentation
 
-| Document                                        | Description                                        |
-| ----------------------------------------------- | -------------------------------------------------- |
-| [Project Charter](docs/project-charter.md)  | Business objectives, project scope and constraints |
+| Document                                  | Description                                        |
+| ----------------------------------------- | -------------------------------------------------- |
+| [Project Charter](docs/project-charter.md) | Business objectives, project scope and constraints |
 
 ## 9. Learning Outcomes
 
